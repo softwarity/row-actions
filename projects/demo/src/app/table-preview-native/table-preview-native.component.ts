@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { MatTableModule } from '@angular/material/table';
 import { MatIconModule } from '@angular/material/icon';
 import { MatButtonModule } from '@angular/material/button';
@@ -18,6 +18,7 @@ import { TablePreviewBase } from '../table-preview/table-preview-base';
     BadgeComponent,
   ],
   templateUrl: './table-preview-native.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styles: [`
   .mat-column-name {
     border-left: 1px dashed var(--mat-sys-outline-variant);

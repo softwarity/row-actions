@@ -1,5 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { Component, DebugElement, provideZonelessChangeDetection } from '@angular/core';
+import { Component, DebugElement, provideZonelessChangeDetection, ChangeDetectionStrategy } from '@angular/core';
 import { By } from '@angular/platform-browser';
 import { RowActionsDirective } from './row-actions.component';
 import { MatTableModule } from '@angular/material/table';
@@ -26,6 +26,7 @@ import { MatButtonModule } from '@angular/material/button';
     </mat-table>
   `,
   standalone: true,
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [
     MatTableModule,
     MatIconModule,
@@ -58,6 +59,7 @@ class TestHostComponent {
     </mat-table>
   `,
   standalone: true,
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [
     MatTableModule,
     MatIconModule,
@@ -89,6 +91,7 @@ class TestHostLeftComponent {
     </mat-table>
   `,
   standalone: true,
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [
     MatTableModule,
     MatIconModule,
@@ -124,6 +127,7 @@ class TestHostMultipleRowsComponent {
     </table>
   `,
   standalone: true,
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [
     MatTableModule,
     MatIconModule,
@@ -155,6 +159,7 @@ class TestHostNativeTableComponent {
     </table>
   `,
   standalone: true,
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [
     MatTableModule,
     MatIconModule,

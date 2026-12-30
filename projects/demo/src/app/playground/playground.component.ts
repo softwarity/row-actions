@@ -1,4 +1,4 @@
-import { CUSTOM_ELEMENTS_SCHEMA, Component, effect, signal } from '@angular/core';
+import { CUSTOM_ELEMENTS_SCHEMA, Component, effect, signal, ChangeDetectionStrategy } from '@angular/core';
 import { MatIconModule } from '@angular/material/icon';
 import { TablePreviewComponent } from '../table-preview/table-preview.component';
 import { TablePreviewNativeComponent } from '../table-preview-native/table-preview-native.component';
@@ -19,6 +19,7 @@ const PALETTES = [
     LoadingIndicatorComponent,
   ],
   templateUrl: './playground.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './playground.component.scss'
 })
 export class PlaygroundComponent {
